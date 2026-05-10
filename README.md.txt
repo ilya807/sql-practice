@@ -1,13 +1,13 @@
-# Решение практических задач по SQL (Яндекс Практикум)
+# Solving Practical SQL Problems (Yandex Practicum)
 
-В данном репозитории собраны решения задач из практического курса по SQL от Яндекс Практикума.
+This repository contains solutions to problems from the Yandex Practicum practical SQL course.
 
-## Какие навыки отработаны:
-* Проектирование сложных запросов к базам данных.
-* Работа с операторами JOIN (объединение таблиц).
-* Использование агрегатных функций (COUNT, SUM, AVG) и группировок (GROUP BY).
-* Фильтрация данных любой сложности (WHERE, HAVING).
-* Работа с подзапросами.
+## Skills practiced:
+* Designing complex database queries.
+* Working with JOIN operators (joining tables).
+* Using aggregate functions (COUNT, SUM, AVG) and groupings (GROUP BY).
+* Filtering data of any complexity (WHERE, HAVING).
+* Working with subqueries.
 
-## Стек:
-* PostgreSQL (стандарт Яндекс Практикума)
+## Stack:
+* PostgreSQL (Yandex Practicum standard)
